@@ -1,5 +1,5 @@
 context:
-  version: "0.1.8"
+  version: "0.1.9"
 
 package:
   name: rustfits
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/esheldon/rustfits/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3e1750f3e39c3625392781c4178a948c31f3eec88daf7cdfa5917ee58ca5c279
+  sha256: 3a21ab6f8f487cf795a8718029678341182c2f66049e1074f568e34a1b0f10dd
 
 build:
-  number: 1
+  number: 0
   python:
     version_independent: true
   skip:
